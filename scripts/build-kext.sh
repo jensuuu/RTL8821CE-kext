@@ -8,7 +8,7 @@ OUT=$(readlink -f -m "${2:?build dir}")
 : "${SDK:?SDK must point at MacOSX15.5.sdk}"
 ARCH=${ARCH:-x86_64}
 DT=${DEPLOYMENT_TARGET:-15.0}
-BUNDLE_ID=${BUNDLE_ID:-com.crangel.RTL8821CEwifi}
+BUNDLE_ID=${BUNDLE_ID:-com.jensuuu.RTL8821CEwifi}
 LD64=${LD64:-ld64.lld}
 JOBS=${JOBS:-$(nproc)}
 PRODUCT=RTL8821CEwifi

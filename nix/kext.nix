@@ -4,7 +4,7 @@
 , src
 , arch ? "x86_64"          # Hackintosh PCIe Wi-Fi => Intel. "arm64" is meaningless here.
 , deploymentTarget ? "15.0"
-, bundleId ? "com.crangel.RTL8821CEwifi"
+, bundleId ? "com.jensuuu.RTL8821CEwifi"
 , adhocSign ? true         # ad-hoc sign the bundle (you still need SIP/kext policy changes or OpenCore)
 , allowIncomplete ? false  # don't fail preflight; keep compiling and report everything that breaks
 }:
